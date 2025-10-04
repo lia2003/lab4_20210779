@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="tw_blue_bg">#9AD0F5</color>
+    <color name="tw_purple">#2B1B64</color>
+    <color name="tw_chip_bg">#FFFFFF</color>
+    <!-- ya debes tener tw_purple -->
+    <color name="nav_bg">@color/tw_purple</color>
+    <color name="nav_item_active">@android:color/white</color>
+    <color name="nav_item_inactive">#80FFFFFF</color> <!-- 50% blanco -->
+</resources>

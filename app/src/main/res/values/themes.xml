@@ -1,0 +1,28 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tema base (Material 3) -->
+    <style name="Base.Theme.Lab4_20210779" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/tw_purple</item>
+        <item name="colorSecondary">@color/tw_blue_bg</item>
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimary</item>
+    </style>
+
+    <!-- Tema de la app -->
+    <style name="Theme.Lab4_20210779" parent="Base.Theme.Lab4_20210779" />
+
+    <!-- Textos del BottomNavigation (Material 3) -->
+    <style name="TextAppearance.Lab4.BottomNav.Active" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.Lab4.BottomNav.Inactive" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <!-- Indicador activo transparente (compatible) -->
+    <style name="BottomNavActiveIndicatorTransparent">
+        <item name="android:color">@android:color/transparent</item>
+    </style>
+
+</resources>

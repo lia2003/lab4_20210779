@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_app"
+    app:startDestination="@id/dest_locations">
+
+    <fragment
+        android:id="@+id/dest_locations"
+        android:name="com.example.lab4_20210779.ui.locations.LocationsFragment"
+        android:label="locations"
+        tools:layout="@layout/fragment_locations" />
+
+    <fragment
+        android:id="@+id/dest_forecast"
+        android:name="com.example.lab4_20210779.ui.forecast.ForecastFragment"
+        android:label="forecast"
+        tools:layout="@layout/fragment_forecast" />
+
+    <fragment
+        android:id="@+id/dest_future"
+        android:name="com.example.lab4_20210779.ui.future.FutureFragment"
+        android:label="future"
+        tools:layout="@layout/fragment_future" />
+</navigation>

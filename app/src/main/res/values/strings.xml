@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">TELE-WEATHER</string>
+    <string name="student_name">Lia Arancibia</string>
+    <string name="enter">Ingresar</string>
+    <string name="made_by">Elaborado por: Lia Arancibia – 20210779</string>
+
+    <string name="tab_locations">Locations</string>
+    <string name="tab_forecast">Pronóstico</string>
+    <string name="tab_future">Futuro</string>
+
+    <string name="title_locations">Búsqueda de Locaciones</string>
+    <string name="title_forecast">Pronósticos del Clima</string>
+    <string name="title_future">Pronóstico Futuro</string>
+
+    <string name="hint_city">Buscar por Ciudad/Distrito</string>
+    <string name="hint_id">idLocation</string>
+    <string name="hint_days">#días Forecast </string>
+    <string name="format_yyyy_mm_dd"></string>
+    <string name="hint_date">día de Interés </string>
+    <string name="search">Buscar</string>
+
+    <!-- Diálogo de red -->
+    <string name="no_network_title">Sin conexión</string>
+    <string name="no_network_msg">Activa Wi-Fi o Datos móviles para continuar.</string>
+    <string name="open_settings">Ir a Configuración</string>
+    <string name="cancel">Cancelar</string>
+</resources>
